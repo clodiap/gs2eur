@@ -38,6 +38,7 @@ gs2eur-extension/
 ├── content.js        # Script injecté dans chaque page : détecte et convertit les prix
 ├── content.css        # Style du badge affichant le prix converti
 ├── popup.html          # Interface du popup
+├── popup.css           # Styles du popup
 ├── popup.js            # Logique du popup (réglages, récupération du taux)
 └── README.md
 ```
